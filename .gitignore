@@ -1,0 +1,255 @@
+# ============================================
+# Aviation Analytics Project - .gitignore
+# ============================================
+
+# ============================================
+# 🔐 SECURITY - SENSITIVE FILES
+# ============================================
+
+# Environment variables (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Azure credentials and config files
+azure_credentials.json
+azure_config.json
+secrets.py
+credentials.py
+# Note: config.py is SAFE to push - it only reads from .env, doesn't contain credentials
+
+# ============================================
+# 📊 DATA FILES - Large datasets
+# ============================================
+
+# Microsoft Access Database (NTSB data)
+*.mdb
+*.accdb
+avall.mdb
+
+# Large CSV data files
+aviation_accidents_COMPLETE.csv
+aviation_DATABRICKS_READY.csv
+aviation_accidents_2024_2025.csv
+ntsb_batch_*.csv
+progress_*.csv
+
+# Downloaded/generated data
+downloaded_*.csv
+*_backup.csv
+
+# Don't ignore the sample format files (small, educational)
+# !sampleformatfiles/
+
+# Parquet files (large binary data)
+*.parquet
+
+# JSON data files (large)
+*.json
+!package.json
+!package-lock.json
+!*.config.json
+!sampleformatfiles/*.json
+
+# ============================================
+# 📁 SAMPLE FORMAT FILES (Optional - keep small samples)
+# ============================================
+# Uncomment below if you want to keep sample files
+# sampleformatfiles/sample_aviation_big.*
+# sampleformatfiles/sample_aviation.*
+
+# ============================================
+# 📝 LOGS AND TEMPORARY FILES
+# ============================================
+
+# Log files
+*.log
+aviation_collection.log
+merger.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~*
+
+# ============================================
+# 🖼️ GENERATED VISUALIZATIONS
+# ============================================
+
+# PNG charts (regenerate from code)
+*.png
+manufacturer_crashes.png
+monthly_trends.png
+
+# ============================================
+# 🐍 PYTHON
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+env.bak/
+venv.bak/
+pythonenv*/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================================
+# 💻 IDE AND EDITOR
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ============================================
+# 🖥️ OPERATING SYSTEM
+# ============================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+
+# ============================================
+# ☁️ AZURE SPECIFIC
+# ============================================
+
+# Azure Functions
+local.settings.json
+
+# Azure ML
+.azureml/
+azureml-logs/
+outputs/
+
+# ============================================
+# 📦 DEPENDENCIES
+# ============================================
+
+# Node (if using any JS tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# 🔧 MISC
+# ============================================
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Large binary files
+*.exe
+*.dll
+*.bin
+
