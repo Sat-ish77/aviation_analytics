@@ -240,7 +240,7 @@ ORDER BY total_crashes DESC
 
 ## 👤 Author
 
-**Satish Dipendra**
+**Satish Wagle**
 
 - GitHub: [@Sat-ish77](https://github.com/Sat-ish77)
 
